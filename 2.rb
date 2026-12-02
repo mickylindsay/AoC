@@ -29,3 +29,6 @@ d=0;gets.chop.chars.each{d+=(a="roygbv".index(_1)-d%6)>0?a:6+a};p d
 d=0;gets.chop.chars.sort_by{"rvbgyo".index(_1)}.each{d+=(a="roygbv".index(_1)-d%6)>0?a:6+a};p d
 
 
+# After submission found alternative brute force solution that gets mine smaller not by bytes but by syntax "tokens".
+# Kudos Valentin Slawicek and Michael Böiers https://golfcoder.org/2026/day/2
+b="roygbv"*1000;d=0;$<.each_char{d+=1+(a=b[1+d..].index(_1));p a};p d
